@@ -142,7 +142,7 @@ if (savedTheme === "light" || savedTheme === "dark") {
 }
 
 themeToggle.addEventListener("click", () => {
-  const current = document.documentElement.dataset.theme || "dark";
+  const current = document.documentElement.dataset.theme || "light";
   const next = current === "light" ? "dark" : "light";
   document.documentElement.dataset.theme = next;
   try {
@@ -234,11 +234,14 @@ function closeProjectModal() {
   if (lastFocusedElement) lastFocusedElement.focus();
 }
 
+window.openProjectModal = openProjectModal;
+window.closeProjectModal = closeProjectModal;
+
 function fillGalleryModal(button) {
   galleryModalElements.image.src = button.dataset.image;
   galleryModalElements.image.alt = button.querySelector("img")?.alt || button.dataset.title;
   galleryModalElements.tag.textContent = button.dataset.tag;
-  galleryModalElements.context.textContent = button.dataset.context || "Manufacturing System";
+  galleryModalElements.context.textContent = button.dataset.context || "Digital System";
   galleryModalElements.title.textContent = button.dataset.title;
   galleryModalElements.description.textContent = button.dataset.desc;
 }

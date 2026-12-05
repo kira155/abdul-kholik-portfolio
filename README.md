@@ -1,54 +1,49 @@
-# Abdul Kholik Portfolio
+# Abdul Kholik — AK OS V8 Personal Developer Workspace
 
-A concise, responsive portfolio for a Staff Process Engineer focused on process improvement, production analytics, automation, and manufacturing digitalization.
+An interactive, recruiter-friendly portfolio presented inside a laptop-style desktop environment. The original portfolio sections, project screenshots, field photos, and CV are retained.
 
-## Main sections
+## Open the portfolio
 
-- Profile
-- What I Deliver
-- On the Shop Floor — real photos from an October 2026 production-tools briefing, with a responsive gallery and photo lightbox (keyboard arrows, touch swipe)
-- Featured Projects
-- Career Journey
-- Tools & Expertise
-- Contact
+1. Extract the ZIP.
+2. Open `index.html` in a modern browser, or upload the complete folder contents to the website root.
+3. Keep the `assets` folder beside `index.html`; the site uses relative paths.
+4. No PHP, database, npm install, build step, or external API key is required.
 
-All five briefing images are optimized locally in `assets/field-notes/` as WebP. The professional portrait remains unchanged. The portfolio does not rely on a server/database or external asset CDN.
+## Desktop apps
 
-The project archive is collapsed by default so the main page stays focused while additional manufacturing dashboards remain available.
+- **Portfolio** — professional overview and profile.
+- **Projects** — six selected projects with real screenshots, category filters, and case-study details.
+- **Skills** — programming languages, tools, and related capabilities.
+- **CV** — preview and download the included PDF.
+- **Contact** — email and LinkedIn.
+- **Terminal** — simulated portfolio command interface (`help`, `whoami`, `skills`, `projects`, `career`, `contact`, `cv`, `open [app]`, `clear`). It is not an operating-system shell.
+- **Code Editor** — illustrative JavaScript, PHP, Python, Java, SQL, and HTML/CSS examples with basic syntax highlighting. These are learning examples, not source code from private company systems.
+- **File Explorer** — browses the CV, profile image, included project screenshots, field-note photos, and career links. The Certificates folder is intentionally empty because no public certificate files were supplied.
+- **Portfolio Assistant** — local, rule-based answers about the portfolio. It does not call an external AI service or send user messages to a server.
 
-## Run locally
+## Workspace features
 
-Open `index.html` directly in a browser, or start a local server:
+- Global search with `Ctrl + K` (or `Cmd + K` on macOS).
+- English / Indonesian switch for the desktop UI and key portfolio sections. Technical project names and some detailed project wording remain in English.
+- Recruiter Mode with a concise profile, career snapshot, selected projects, and CV shortcut.
+- Fullscreen workspace.
+- Draggable application windows on desktop; minimize, maximize/restore, and close controls.
+- Project filters: All, Web, Android, Desktop, Database, Automation, and Engineering.
+- Short, skippable startup animation; respects reduced-motion preferences.
+- Responsive layout for desktop and mobile, plus the existing light/dark theme control.
 
-```bash
-python -m http.server 8000
-```
+## Main files
 
-Then open `http://localhost:8000`.
+- `index.html` — page structure and desktop workspace markup.
+- `styles.css` — base portfolio styles.
+- `studio.css` — visual refinements from the approved portfolio version.
+- `desktop.css` — laptop, desktop OS, app-window, and V8 styles.
+- `script.js` — existing portfolio navigation, project case-study modal, gallery, and theme behaviour.
+- `desktop.js` — AK OS apps, search, terminal, editor, file explorer, assistant, recruiter mode, language switching, dragging, fullscreen, and startup behaviour.
+- `assets/` — profile image, CV, project screenshots, field-note photos, and favicon.
 
-## Deploy to GitHub Pages
+## Notes
 
-1. Upload the contents of this folder to the `abdul-kholik-portfolio` repository.
-2. Open **Settings → Pages**.
-3. Select **Deploy from a branch**.
-4. Select the `main` branch and the `/root` folder.
-5. Save and wait for deployment to complete.
-
-## Structure
-
-- `index.html` — page structure and content
-- `styles.css` — themes and responsive layout
-- `script.js` — navigation, animations, theme switching, modals, and email copy
-- `assets/` — profile photo and project screenshots
-
-## CV download
-
-The website includes `assets/Abdul-Kholik-CV.pdf`, linked from the navigation, hero section, and contact section. The professional contact email used across the website is `abdulkholikk953@gmail.com`.
-
-
-## Newly added case studies (October 2026)
-
-- **Andon Call — Smart Response System:** Android interface for priority support calls between production, IPQC, PE and OQC, including receiver view and high-priority overlay.
-- **Portal Karyawan — Workforce Management:** Internal portal for attendance, overtime workflow, surat SP, skill matrix, supervisor views and role-based access. All operational values, employee identities and credentials shown in the *public* screenshots have been removed.
-
-The public portfolio includes only the already-redacted assets in `assets/projects/new/`. The original internal screenshots are deliberately excluded from the distribution archive.
+- Project screenshots and the PDF CV are included locally.
+- No public live-demo URLs were added because no verified public project URLs were supplied.
+- The terminal and assistant are intentionally local portfolio demonstrations, not connected to the user's computer or an external AI service.

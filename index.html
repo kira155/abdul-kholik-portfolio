@@ -1,22 +1,26 @@
 <!DOCTYPE html>
-<html lang="en">
+<html lang="en" data-theme="light">
 <head>
   <meta charset="utf-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <meta name="description" content="Abdul Kholik — Staff Process Engineer focused on process improvement, production analytics, automation, and digital manufacturing systems." />
-  <meta name="theme-color" content="#080b12" />
-  <meta property="og:title" content="Abdul Kholik — Staff Process Engineer" />
-  <meta property="og:description" content="Process improvement, production analytics, automation, and practical manufacturing systems." />
+  <meta name="description" content="Abdul Kholik — IT, software development and process engineering. Web applications, mobile solutions, automation, analytics and business systems." />
+  <meta name="theme-color" content="#f4f6fa" />
+  <meta property="og:title" content="Abdul Kholik — Software Development &amp; Process Engineering" />
+  <meta property="og:description" content="Web and mobile applications, IT systems, automation, data analytics and process improvement." />
   <meta property="og:image" content="assets/abdul-kholik-profile.webp" />
-  <title>Abdul Kholik | Staff Process Engineer</title>
+  <title>Abdul Kholik | IT, Software Development &amp; Process Engineering</title>
   <link href="assets/favicon.svg" rel="icon" type="image/svg+xml" />
   <link href="styles.css" rel="stylesheet" />
+  <link href="studio.css?v=8" rel="stylesheet" />
+  <link href="desktop.css?v=8" rel="stylesheet" />
   <script>document.documentElement.classList.add('js');</script>
 </head>
 <body>
+  <div class="ak-boot" id="akBoot" role="status" aria-label="Loading portfolio workspace">
+    <div class="ak-boot-card"><div class="ak-boot-mark">AK</div><p>ABDUL KHOLIK</p><strong>Personal Workspace</strong><div class="ak-boot-progress"><i></i></div><button type="button" id="akBootSkip">Skip intro</button></div>
+  </div>
   <div aria-hidden="true" class="scroll-progress" id="scrollProgress"></div>
-  <div aria-hidden="true" class="ambient ambient-one"></div>
-  <div aria-hidden="true" class="ambient ambient-two"></div>
+
 
   <header class="site-header" id="siteHeader">
     <div class="container nav-wrap">
@@ -24,15 +28,15 @@
         <span class="brand-mark">AK</span>
         <span class="brand-copy">
           <strong>Abdul Kholik</strong>
-          <small>Process Engineering</small>
+          <small>IT · Software · Engineering</small>
         </span>
       </a>
 
       <nav aria-label="Primary navigation" class="main-nav" id="mainNav">
         <a href="#profile">Profile</a>
         <a href="#deliver">What I Deliver</a>
-        <a href="#fieldwork">Field Notes</a>
         <a href="#projects">Projects</a>
+        <a href="#fieldwork">Field Notes</a>
         <a href="#journey">Career</a>
         <a href="#expertise">Expertise</a>
         <a href="assets/Abdul-Kholik-CV.pdf" download>CV</a>
@@ -52,85 +56,75 @@
   </header>
 
   <main>
-    <section class="hero section" id="home">
-      <div class="container hero-grid">
-        <div class="hero-copy reveal">
-          <div class="status-pill"><span></span> Jakarta, Indonesia · Staff Process Engineer</div>
-          <p class="eyebrow">PROCESS ENGINEERING · DATA · AUTOMATION</p>
-          <h1>
-            Better processes.
-            <span>Smarter manufacturing.</span>
-          </h1>
-          <p class="hero-lead">
-            I connect hands-on manufacturing experience with process improvement, data analytics, and practical digital tools that teams can actually use.
-          </p>
-          <div class="hero-actions">
-            <a class="button button-primary" href="#projects">
-              View Selected Work
-              <svg aria-hidden="true" viewBox="0 0 24 24"><path d="m9 18 6-6-6-6"></path></svg>
-            </a>
-            <a class="button button-ghost" href="assets/Abdul-Kholik-CV.pdf" download>
-              Download CV
-              <svg aria-hidden="true" viewBox="0 0 24 24"><path d="M12 3v12M7 10l5 5 5-5M5 21h14"></path></svg>
-            </a>
-            <a class="button button-ghost" href="https://www.linkedin.com/in/abdulkholik15/" rel="noopener noreferrer" target="_blank">
-              LinkedIn
-              <svg aria-hidden="true" viewBox="0 0 24 24"><path d="M7 17 17 7M8 7h9v9"></path></svg>
-            </a>
-          </div>
-          <div aria-label="Professional highlights" class="hero-proof">
-            <article><strong>4+ Years</strong><span>Manufacturing experience</span></article>
-            <article><strong>Shop Floor → PE</strong><span>Practical process perspective</span></article>
-            <article><strong>Data + Systems</strong><span>For faster decisions</span></article>
-          </div>
-        </div>
-
-        <div aria-label="Abdul Kholik profile" class="hero-stage reveal delay-1">
-          <div aria-hidden="true" class="stage-grid"></div>
-          <div class="portrait-card">
-            <div class="portrait-topbar"><span>PROFILE / 2026</span><span class="live-dot">ACTIVE</span></div>
-            <div class="portrait-frame">
-              <img alt="Professional portrait of Abdul Kholik" src="assets/abdul-kholik-profile.webp" />
-              <div class="portrait-shade"></div>
-              <div class="portrait-label"><span>Current Role</span><strong>Staff Process Engineer</strong></div>
+    <section class="hero section desktop-hero" id="home">
+  <div class="container os-hero-grid">
+    <div class="hero-copy os-intro">
+      <div class="intro-line"><span></span> HELLO, I'M ABDUL KHOLIK</div>
+      <h1>Software.<br><em>Systems.</em><br>Solutions.</h1>
+      <p class="hero-role">IT &amp; Software Development<span class="role-secondary">Process Engineering &amp; Automation</span></p>
+      <p class="hero-lead">I develop practical applications, automate workflows and connect technology with real business needs.</p>
+      <div class="hero-actions"><a class="button button-primary" href="#projects">View all projects <span aria-hidden="true">↗</span></a><a class="button button-ghost" href="assets/Abdul-Kholik-CV.pdf" download>Download CV <span aria-hidden="true">↓</span></a></div>
+      <div class="os-tech"><span class="tech-js">JS</span><span class="tech-php">php</span><span class="tech-py">Py</span><span class="tech-java">Java</span><span class="tech-db">SQL</span><span class="tech-html">&lt;/&gt;</span></div>
+      <p class="os-tech-label">JavaScript · PHP · Python · Java · MySQL · HTML/CSS</p>
+    </div>
+    <div class="os-stage">
+      <div class="os-stage-head"><span><i></i> INTERACTIVE PORTFOLIO</span><button type="button" id="osHome" class="os-home">Show desktop <span>↗</span></button></div>
+      <div class="os-laptop" id="osLaptop">
+        <div class="os-lid"><div class="os-camera" aria-hidden="true"></div>
+          <div class="os-screen" id="osScreen">
+            <div class="os-wallpaper" aria-hidden="true"><div class="os-ribbon os-ribbon-one"></div><div class="os-ribbon os-ribbon-two"></div><div class="os-ribbon os-ribbon-three"></div></div>
+            <div class="os-menubar"><span><b>AK</b> <span data-i18n="desktopName">Portfolio desktop</span></span><div class="os-menubar-actions"><button type="button" id="osSearchButton" title="Search (Ctrl + K)"><span aria-hidden="true">⌕</span><small>Search</small></button><button type="button" id="osLanguageToggle" title="Switch language">EN / ID</button><button type="button" id="osRecruiterToggle" title="Recruiter view">Recruiter view</button><span class="os-system"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M3 9a14 14 0 0 1 18 0M6 13a9 9 0 0 1 12 0M10 17a3 3 0 0 1 4 0" stroke="currentColor" stroke-width="2" fill="none" stroke-linecap="round"/><circle cx="12" cy="20" r="1" fill="currentColor"/></svg><span id="osClock">09:41</span></span></div></div>
+            <div class="os-desktop">
+              <div class="os-shortcuts" aria-label="Desktop applications"><button class="os-shortcut" data-os-app="portfolio" type="button"><span class="os-icon os-portfolio"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="5" y="3" width="14" height="18" rx="3"/><circle cx="12" cy="9" r="3"/><path d="M7.5 18v-1a4.5 4.5 0 0 1 9 0v1"/></svg></span><span>Portfolio</span></button><button class="os-shortcut" data-os-app="projects" type="button"><span class="os-icon os-projects"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3 7a2 2 0 0 1 2-2h5l2 2h7a2 2 0 0 1 2 2v10H3z"/><path d="M3 10h18"/></svg></span><span>Projects</span></button><button class="os-shortcut" data-os-app="skills" type="button"><span class="os-icon os-skills"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m8 6-6 6 6 6m8-12 6 6-6 6m-3-15-2 18"/></svg></span><span>Skills</span></button><button class="os-shortcut" data-os-app="cv" type="button"><span class="os-icon os-cv"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M6 3h8l5 5v13H6zM14 3v6h5M9 13h7M9 17h7"/></svg></span><span>CV</span></button><button class="os-shortcut" data-os-app="contact" type="button"><span class="os-icon os-contact"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3" y="5" width="18" height="14" rx="3"/><path d="m3 7 9 6 9-6"/></svg></span><span>Contact</span></button>
+                <button class="os-shortcut" data-os-app="terminal" type="button"><span class="os-icon os-terminal"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m5 7 5 5-5 5m7 0h7"/></svg></span><span>Terminal</span></button>
+                <button class="os-shortcut" data-os-app="code" type="button"><span class="os-icon os-code"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m8 6-6 6 6 6m8-12 6 6-6 6m-3-15-2 18"/></svg></span><span>Code Editor</span></button>
+                <button class="os-shortcut" data-os-app="files" type="button"><span class="os-icon os-files"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3 7a2 2 0 0 1 2-2h5l2 2h7a2 2 0 0 1 2 2v10H3z"/></svg></span><span>Files</span></button>
+                <button class="os-shortcut" data-os-app="assistant" type="button"><span class="os-icon os-assistant"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 3v3m0 12v3M3 12h3m12 0h3M5.6 5.6l2.1 2.1m8.6 8.6 2.1 2.1m0-12.8-2.1 2.1m-8.6 8.6-2.1 2.1"/><circle cx="12" cy="12" r="4"/></svg></span><span>Assistant</span></button>
+              </div>
+              <div class="os-welcome"><span>PERSONAL WORKSPACE</span><strong>Welcome to my portfolio.</strong><p>Select an app to get started.</p><button data-os-app="projects" type="button">Explore projects ↗</button></div>
+              <section class="os-window" id="osWindow" aria-labelledby="osWindowTitle" hidden>
+                <div class="os-titlebar"><span class="os-window-title"><span id="osWindowIcon"></span><strong id="osWindowTitle">Projects</strong></span><div class="os-window-controls"><button type="button" id="osMinimize" aria-label="Minimize window" title="Minimize">−</button><button type="button" id="osMaximize" aria-label="Maximize window" title="Maximize">□</button><button type="button" id="osClose" aria-label="Close window" title="Close">×</button></div></div>
+                <div class="os-window-body" id="osWindowBody" tabindex="0"></div>
+              </section>
             </div>
-            <div class="portrait-footer">
-              <div><span>Focus</span><strong>Process Improvement</strong></div>
-              <span class="monogram">AK</span>
-            </div>
+            <div class="os-taskbar"><button id="osStart" type="button" title="Show desktop" aria-label="Show desktop"><svg viewBox="0 0 24 24" aria-hidden="true"><path fill="currentColor" d="M3 3h8v8H3zm10 0h8v8h-8zM3 13h8v8H3zm10 0h8v8h-8z"/></svg></button><div class="os-dock" aria-label="Taskbar applications"><button class="os-dock-app" data-os-app="portfolio" type="button" aria-label="Open Portfolio" title="Portfolio"><span class="os-icon os-portfolio"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="5" y="3" width="14" height="18" rx="3"/><circle cx="12" cy="9" r="3"/><path d="M7.5 18v-1a4.5 4.5 0 0 1 9 0v1"/></svg></span></button><button class="os-dock-app" data-os-app="projects" type="button" aria-label="Open Projects" title="Projects"><span class="os-icon os-projects"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3 7a2 2 0 0 1 2-2h5l2 2h7a2 2 0 0 1 2 2v10H3z"/><path d="M3 10h18"/></svg></span></button><button class="os-dock-app" data-os-app="skills" type="button" aria-label="Open Skills" title="Skills"><span class="os-icon os-skills"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m8 6-6 6 6 6m8-12 6 6-6 6m-3-15-2 18"/></svg></span></button><button class="os-dock-app" data-os-app="cv" type="button" aria-label="Open CV" title="CV"><span class="os-icon os-cv"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M6 3h8l5 5v13H6zM14 3v6h5M9 13h7M9 17h7"/></svg></span></button><button class="os-dock-app" data-os-app="contact" type="button" aria-label="Open Contact" title="Contact"><span class="os-icon os-contact"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3" y="5" width="18" height="14" rx="3"/><path d="m3 7 9 6 9-6"/></svg></span></button>
+              <button class="os-dock-app" data-os-app="terminal" type="button" aria-label="Open Terminal" title="Terminal"><span class="os-icon os-terminal"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m5 7 5 5-5 5m7 0h7"/></svg></span></button>
+              <button class="os-dock-app" data-os-app="code" type="button" aria-label="Open Code Editor" title="Code Editor"><span class="os-icon os-code"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m8 6-6 6 6 6m8-12 6 6-6 6m-3-15-2 18"/></svg></span></button>
+              <button class="os-dock-app" data-os-app="files" type="button" aria-label="Open Files" title="Files"><span class="os-icon os-files"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3 7a2 2 0 0 1 2-2h5l2 2h7a2 2 0 0 1 2 2v10H3z"/></svg></span></button>
+              <button class="os-dock-app" data-os-app="assistant" type="button" aria-label="Open Assistant" title="Assistant"><span class="os-icon os-assistant"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 3v3m0 12v3M3 12h3m12 0h3M5.6 5.6l2.1 2.1m8.6 8.6 2.1 2.1m0-12.8-2.1 2.1m-8.6 8.6-2.1 2.1"/><circle cx="12" cy="12" r="4"/></svg></span></button>
+            </div><span class="os-task-status"><i></i> Ready</span></div>
           </div>
-          <div class="floating-card floating-card-one">
-            <span class="floating-icon">01</span>
-            <div><small>Engineering</small><strong>Process &amp; Standardization</strong></div>
-          </div>
-          <a class="floating-card floating-card-two field-preview-link" href="#fieldwork" aria-label="View my shop-floor photo documentation">
-            <span class="floating-icon">↗</span>
-            <div><small>From the factory floor</small><strong>View field notes</strong></div>
-          </a>
+          <div class="os-bezel-brand">AK</div>
         </div>
+        <div class="os-hinge" aria-hidden="true"></div><div class="os-keyboard-base" aria-hidden="true"><div class="os-keyboard"><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i></div><div class="os-trackpad"></div></div><div class="os-front-edge" aria-hidden="true"></div>
+        <div class="os-float os-float-left" aria-hidden="true"><span class="tech-php">php</span></div><div class="os-float os-float-right" aria-hidden="true"><span class="tech-js">JS</span></div>
       </div>
-    </section>
+      <div class="os-stage-foot"><span>Click an app to open a window.</span><button id="osExpand" type="button">⛶ <span>Expand workspace</span></button></div>
+    </div>
+  </div>
+</section>
 
     <section class="section" id="profile">
       <div class="container">
         <div class="section-head reveal">
           <div>
             <p class="section-kicker">01 / PROFESSIONAL SUMMARY</p>
-            <h2>Shop-floor experience with an engineering and digital mindset.</h2>
+            <h2>Technology meets practical engineering.</h2>
           </div>
           <p class="section-intro">
-            My background across quality control, technical troubleshooting, and process engineering helps me connect operational problems with practical solutions.
+            I combine software development and IT with experience in quality control, technical troubleshooting and process engineering to build practical systems.
           </p>
         </div>
 
         <div class="about-bento about-compact">
           <article class="bento-card story-card reveal">
+            <div class="profile-photo"><img src="assets/abdul-kholik-profile.webp" alt="Professional portrait of Abdul Kholik" loading="lazy"><span>Abdul Kholik<br><small>IT · Software · Engineering</small></span></div>
             <span class="card-index">01</span>
             <div>
               <p class="card-label">PROFILE</p>
-              <h3>From production operations to process improvement.</h3>
+              <h3>A practical background. A technology-driven approach.</h3>
               <p>
-                I started on the production floor, developed technical and quality experience, and moved into Process Engineering in July 2025. Today, I work on process analysis, standardization, production trials, KPI monitoring, and manufacturing digitalization.
+                I study Informatics Engineering and develop web systems, mobile applications and automation tools. My experience in production, quality control and technical troubleshooting led to Process Engineering in July 2025, where I also work on internal system development, process analysis and digitalization.
               </p>
             </div>
           </article>
@@ -140,9 +134,9 @@
             <p class="card-label">AT A GLANCE</p>
             <div class="quick-facts">
               <div><span>Current Role</span><strong>Staff Process Engineer</strong></div>
-              <div><span>Industry</span><strong>Computer Manufacturing</strong></div>
-              <div><span>Strength</span><strong>Operations + Digital Systems</strong></div>
-              <div><span>Approach</span><strong>Measure. Improve. Standardize.</strong></div>
+              <div><span>Technical Focus</span><strong>IT &amp; Software Development</strong></div>
+              <div><span>Strength</span><strong>Software + Business Processes</strong></div>
+              <div><span>Approach</span><strong>Analyze. Build. Improve.</strong></div>
             </div>
           </article>
         </div>
@@ -154,33 +148,201 @@
         <div class="section-head reveal">
           <div>
             <p class="section-kicker">02 / WHAT I DELIVER</p>
-            <h2>Engineering work that supports daily operations.</h2>
+            <h2>Building useful software and better processes.</h2>
           </div>
-          <p class="section-intro">Focused on clear data, stable processes, and tools that are practical for production teams.</p>
+          <p class="section-intro">From application interfaces and databases to automation, analytics and operational improvement.</p>
         </div>
 
         <div class="deliver-grid">
           <article class="deliver-card reveal">
             <span>01</span>
-            <h3>Process Improvement</h3>
-            <p>Cycle-time analysis, line balancing, root-cause analysis, trials, and follow-up actions.</p>
+            <h3>Software Development</h3>
+            <p>Web applications, mobile solutions, desktop utilities, responsive interfaces and database-backed workflows.</p>
           </article>
           <article class="deliver-card reveal delay-1">
             <span>02</span>
-            <h3>Production Analytics</h3>
-            <p>KPI, output, efficiency, productivity, downtime, loss time, and performance monitoring.</p>
+            <h3>IT &amp; Automation</h3>
+            <p>Internal systems, technical troubleshooting, access control, traceability and repetitive-task automation.</p>
           </article>
           <article class="deliver-card reveal">
             <span>03</span>
-            <h3>Digital Systems</h3>
-            <p>Internal applications for reporting, traceability, quality, maintenance, inventory, and workflow control.</p>
+            <h3>Data &amp; Business Systems</h3>
+            <p>SQL, reporting dashboards, inventory, employee workflows, operational KPIs and performance monitoring.</p>
           </article>
           <article class="deliver-card reveal delay-1">
             <span>04</span>
-            <h3>Standardization</h3>
-            <p>Work instructions, process flow, visual standards, revision control, and operational documentation.</p>
+            <h3>Process Engineering</h3>
+            <p>Root-cause analysis, cycle time, line balancing, work instructions, production trials and standardization.</p>
           </article>
         </div>
+      </div>
+    </section>
+
+    <section class="section" id="projects">
+      <div class="container">
+        <div class="section-head reveal">
+          <div>
+            <p class="section-kicker">03 / FEATURED PROJECTS</p>
+            <h2>Selected software &amp; digital systems.</h2>
+          </div>
+          <p class="section-intro">Web applications, Android solutions, desktop utilities and data dashboards built around real business workflows.</p>
+        </div>
+
+        <article class="featured-project reveal">
+          <div class="featured-media">
+            <div aria-hidden="true" class="browser-bar"><span></span><span></span><span></span><p>production.local / leader-dashboard</p></div>
+            <img alt="Production and Leader Dashboard" loading="lazy" src="assets/projects/production-dashboard.png" />
+          </div>
+          <div class="featured-content">
+            <div class="project-meta"><span>WEB APPLICATION / ANALYTICS</span><span>2026</span></div>
+            <h3>Production &amp; Leader Dashboard</h3>
+            <p>One operational view for targets, hourly output, WIP, rework, loss time, and line performance.</p>
+            <div class="feature-points">
+              <span><i></i> Faster line-status review</span>
+              <span><i></i> Consistent KPI visibility</span>
+              <span><i></i> Cross-functional monitoring</span>
+            </div>
+            <div class="tag-row"><span>PHP</span><span>MySQL</span><span>JavaScript</span><span>Data Visualization</span></div>
+            <button class="text-button project-detail-button" data-project="production-dashboard" type="button">View Case Study <span>↗</span></button>
+          </div>
+        </article>
+
+        <div class="featured-new-head reveal">
+          <div class="new-project-label"><span class="new-project-dot"></span> APPLICATION DEVELOPMENT</div>
+          <p>Mobile and web applications for communication, workforce management and day-to-day business operations.</p>
+        </div>
+
+        <div class="spotlight-grid">
+          <article class="spotlight-card spotlight-andon reveal">
+            <div class="spotlight-image">
+              <img alt="Andon Call smart response Android system overview" loading="lazy" src="assets/projects/new/andon-call-overview.webp" />
+              <span class="spotlight-image-badge">MOBILE APPLICATION</span>
+            </div>
+            <div class="spotlight-body">
+              <div class="project-meta"><span>02 / ANDROID DEVELOPMENT</span><span>2026</span></div>
+              <h3>Andon Call <span>— Smart Response System</span></h3>
+              <p>Android-based assistance requests connecting production lines with support teams for quality and process issues.</p>
+              <div class="spotlight-feature-list"><span>Priority call &amp; incoming overlay</span><span>Team-specific routing</span><span>Call status &amp; history</span></div>
+              <div class="spotlight-actions">
+                <button class="text-button project-detail-button" data-project="andon-call" type="button">Explore Project <span>↗</span></button>
+                <button class="spotlight-secondary gallery-open" data-image="assets/projects/new/andon-receiver-console.webp" data-tag="ANDROID APP" data-title="Andon Call — Receiver Console" data-desc="Receiver-side interface for process engineering, with active-call and overlay support." type="button">App Screens <span>↗</span></button>
+              </div>
+            </div>
+          </article>
+          <article class="spotlight-card spotlight-portal reveal delay-1">
+            <div class="spotlight-image">
+              <img alt="Portal Karyawan supervisor dashboard with internal figures and identity redacted" loading="lazy" src="assets/projects/new/portal-dashboard-anonymized.webp" />
+              <span class="spotlight-image-badge">WORKFORCE OPERATIONS</span>
+            </div>
+            <div class="spotlight-body">
+              <div class="project-meta"><span>03 / WEB DEVELOPMENT</span><span>2026</span></div>
+              <h3>Portal Karyawan <span>— Workforce Management</span></h3>
+              <p>Role-based employee portal connecting attendance, overtime, warning letters, skill matrix, and supervisor approvals.</p>
+              <div class="spotlight-feature-list"><span>Attendance &amp; overtime</span><span>SP letters &amp; verification</span><span>Skill matrix &amp; user roles</span></div>
+              <div class="spotlight-actions">
+                <button class="text-button project-detail-button" data-project="employee-portal" type="button">Explore Project <span>↗</span></button>
+                <button class="spotlight-secondary gallery-open" data-image="assets/projects/new/portal-overtime-anonymized.webp" data-tag="DATA ANONYMIZED" data-title="Portal Karyawan — Overtime Workflow" data-desc="Leader-side overtime requests and approval status. Original employee identities, dates, hours and counts are permanently hidden in this public screenshot." type="button">Overtime View <span>↗</span></button>
+              </div>
+              <p class="privacy-caption">Screenshots anonymized for public viewing — internal figures and personal data hidden.</p>
+            </div>
+          </article>
+        </div>
+
+        <div class="spotlight-screen-strip reveal" aria-label="Additional application screens">
+          <div class="screen-strip-head"><strong>More interface previews</strong><span>Click to inspect</span></div>
+          <div class="screen-strip-items">
+            <button class="screen-shot gallery-open" type="button" data-image="assets/projects/new/andon-receiver-console.webp" data-tag="ANDROID" data-title="Andon Call — Receiver Console" data-desc="Process Engineering receiver interface with incoming calls, history, and priority overlay controls.">
+              <img alt="Andon Call PE receiver console" src="assets/projects/new/andon-receiver-console.webp" loading="lazy" /><span>Receiver console ↗</span>
+            </button>
+            <button class="screen-shot gallery-open" type="button" data-image="assets/projects/new/andon-priority-call.webp" data-tag="ANDROID" data-title="Andon Call — Priority Overlay" data-desc="Priority call interface designed to alert a receiving team when the application is in the background.">
+              <img alt="Andon Call high priority overlay on Android" src="assets/projects/new/andon-priority-call.webp" loading="lazy" /><span>Priority overlay ↗</span>
+            </button>
+            <button class="screen-shot gallery-open" type="button" data-image="assets/projects/new/portal-login-anonymized.webp" data-tag="ANONYMIZED" data-title="Portal Karyawan — Login" data-desc="Role-based employee access screen with credentials removed from the public preview.">
+              <img alt="Portal Karyawan login screen with credentials hidden" src="assets/projects/new/portal-login-anonymized.webp" loading="lazy" /><span>Secure login ↗</span>
+            </button>
+            <button class="screen-shot gallery-open" type="button" data-image="assets/projects/new/portal-overtime-anonymized.webp" data-tag="ANONYMIZED" data-title="Portal Karyawan — Overtime Workflow" data-desc="Leader overtime requests and approval tracking. Employee records, dates, counts, and line identifiers are intentionally hidden.">
+              <img alt="Portal Karyawan overtime table with all sensitive record values removed" src="assets/projects/new/portal-overtime-anonymized.webp" loading="lazy" /><span>Overtime approval ↗</span>
+            </button>
+          </div>
+        </div>
+
+        <div class="project-grid project-grid-three">
+          <article class="project-card reveal">
+            <div class="project-image">
+              <img alt="Digital Work Instruction System" loading="lazy" src="assets/projects/work-instruction-system.png" />
+              <span class="project-chip">Web Application</span>
+            </div>
+            <div class="project-card-content">
+              <div class="project-meta"><span>04</span><span>Digital Document</span></div>
+              <h3>Digital Work Instruction</h3>
+              <p>Structured work steps, visuals, standards, tools, cycle time, and revision control.</p>
+              <button class="text-button project-detail-button" data-project="work-instruction" type="button">Project Details <span>↗</span></button>
+            </div>
+          </article>
+
+          <article class="project-card reveal delay-1">
+            <div class="project-image">
+              <img alt="Cleaning Stock Management System" loading="lazy" src="assets/projects/cleaning-stock-dashboard.webp" />
+              <span class="project-chip">Business Application</span>
+            </div>
+            <div class="project-card-content">
+              <div class="project-meta"><span>05</span><span>Inventory System</span></div>
+              <h3>Cleaning Stock Management</h3>
+              <p>Stock, requests, incoming and outgoing goods, alerts, reporting, and access control.</p>
+              <button class="text-button project-detail-button" data-project="cleaning-stock" type="button">Project Details <span>↗</span></button>
+            </div>
+          </article>
+
+          <article class="project-card reveal">
+            <div class="project-image">
+              <img alt="Clone Scanner SSD and NVMe Detector" loading="lazy" src="assets/projects/gallery/clone-scanner-dashboard.jpg" />
+              <span class="project-chip">Desktop Automation</span>
+            </div>
+            <div class="project-card-content">
+              <div class="project-meta"><span>06</span><span>Desktop Utility</span></div>
+              <h3>Clone Scanner</h3>
+              <p>Automatic validation for storage, serial number, firmware, health, capacity, and Windows build.</p>
+              <button class="text-button project-detail-button" data-project="clone-scanner" type="button">Project Details <span>↗</span></button>
+            </div>
+          </article>
+        </div>
+
+        <details class="system-archive reveal">
+          <summary>
+            <span><small>MORE WORK</small><strong>Explore additional dashboards &amp; IT systems</strong></span>
+            <span class="archive-count">7 PROJECT VIEWS <i>＋</i></span>
+          </summary>
+          <div class="gallery-grid compact-gallery">
+            <article class="gallery-card">
+              <div class="gallery-thumb"><img alt="Production KPI Dashboard" loading="lazy" src="assets/projects/production-kpi-dashboard.webp" /><span class="gallery-tag">Performance</span></div>
+              <div class="gallery-copy"><h3>Production KPI Dashboard</h3><button class="text-button gallery-open" data-desc="A management view for operational health, trends, achievement, focus areas, and key issues." data-image="assets/projects/production-kpi-dashboard.webp" data-tag="Performance" data-title="Production KPI Dashboard" type="button">View Screen <span>↗</span></button></div>
+            </article>
+            <article class="gallery-card">
+              <div class="gallery-thumb"><img alt="Maintenance Summary Dashboard" loading="lazy" src="assets/projects/maintenance-dashboard.png" /><span class="gallery-tag">Maintenance</span></div>
+              <div class="gallery-copy"><h3>Maintenance Summary</h3><button class="text-button gallery-open" data-desc="Tracks maintenance projects, equipment condition, inspections, evidence, and follow-up actions." data-image="assets/projects/maintenance-dashboard.png" data-tag="Maintenance" data-title="Maintenance Summary Dashboard" type="button">View Screen <span>↗</span></button></div>
+            </article>
+            <article class="gallery-card">
+              <div class="gallery-thumb"><img alt="Manpower Cost Dashboard" loading="lazy" src="assets/projects/mp-cost-dashboard.webp" /><span class="gallery-tag">Cost Analytics</span></div>
+              <div class="gallery-copy"><h3>Manpower Cost Dashboard</h3><button class="text-button gallery-open" data-desc="Connects production output, manpower cost, and cost per unit for efficiency analysis." data-image="assets/projects/mp-cost-dashboard.webp" data-tag="Cost Analytics" data-title="Manpower Cost Dashboard" type="button">View Screen <span>↗</span></button></div>
+            </article>
+            <article class="gallery-card">
+              <div class="gallery-thumb"><img alt="PPIC Dashboard Intransit Material" loading="lazy" src="assets/projects/gallery/ppic-intransit-dashboard.png" /><span class="gallery-tag">PPIC</span></div>
+              <div class="gallery-copy"><h3>PPIC In-transit Material</h3><button class="text-button gallery-open" data-desc="Tracks material status, verification, warehouse distribution, line distribution, and priority items." data-image="assets/projects/gallery/ppic-intransit-dashboard.png" data-tag="PPIC" data-title="PPIC In-transit Material Dashboard" type="button">View Screen <span>↗</span></button></div>
+            </article>
+            <article class="gallery-card">
+              <div class="gallery-thumb"><img alt="Repair Combined Public Dashboard" loading="lazy" src="assets/projects/gallery/repair-public-dashboard.png" /><span class="gallery-tag">Repair Flow</span></div>
+              <div class="gallery-copy"><h3>Repair Flow Dashboard</h3><button class="text-button gallery-open" data-desc="Summarizes opening balance, quantity in, quantity out, remaining balance, and repair-area flow." data-image="assets/projects/gallery/repair-public-dashboard.png" data-tag="Repair Flow" data-title="Repair Combined Public Dashboard" type="button">View Screen <span>↗</span></button></div>
+            </article>
+            <article class="gallery-card">
+              <div class="gallery-thumb"><img alt="IPQC Findings Dashboard" loading="lazy" src="assets/projects/gallery/ipqc-findings-dashboard.png" /><span class="gallery-tag">IPQC</span></div>
+              <div class="gallery-copy"><h3>IPQC Findings Dashboard</h3><button class="text-button gallery-open" data-desc="Shows findings, involved operators, production lines, categories, and user rankings." data-image="assets/projects/gallery/ipqc-findings-dashboard.png" data-tag="IPQC" data-title="IPQC Findings Dashboard" type="button">View Screen <span>↗</span></button></div>
+            </article>
+            <article class="gallery-card">
+              <div class="gallery-thumb"><img alt="OQC Dashboard" loading="lazy" src="assets/projects/gallery/oqc-dashboard.png" /><span class="gallery-tag">OQC</span></div>
+              <div class="gallery-copy"><h3>OQC Quality Dashboard</h3><button class="text-button gallery-open" data-desc="Reviews defect totals, failure rates, line distribution, causes, trends, and responsible users." data-image="assets/projects/gallery/oqc-dashboard.png" data-tag="OQC" data-title="OQC Quality Dashboard" type="button">View Screen <span>↗</span></button></div>
+            </article>
+          </div>
+        </details>
       </div>
     </section>
 
@@ -188,7 +350,7 @@
       <div class="container">
         <div class="fieldwork-heading reveal">
           <div class="fieldwork-heading-main">
-            <p class="section-kicker">03 / BEHIND THE WORK</p>
+            <p class="section-kicker">04 / BEHIND THE WORK</p>
             <h2 id="fieldworkTitle">Not just behind a screen. <span>On the shop floor.</span></h2>
           </div>
           <div class="fieldwork-heading-side">
@@ -275,189 +437,21 @@
       </div>
     </section>
 
-    <section class="section" id="projects">
-      <div class="container">
-        <div class="section-head reveal">
-          <div>
-            <p class="section-kicker">04 / FEATURED PROJECTS</p>
-            <h2>Selected systems built for real operational needs.</h2>
-          </div>
-          <p class="section-intro">A focused selection showing how I combine manufacturing knowledge, data, and software.</p>
-        </div>
-
-        <article class="featured-project reveal">
-          <div class="featured-media">
-            <div aria-hidden="true" class="browser-bar"><span></span><span></span><span></span><p>production.local / leader-dashboard</p></div>
-            <img alt="Production and Leader Dashboard" loading="lazy" src="assets/projects/production-dashboard.png" />
-          </div>
-          <div class="featured-content">
-            <div class="project-meta"><span>FEATURED PROJECT</span><span>2026</span></div>
-            <h3>Production &amp; Leader Dashboard</h3>
-            <p>One operational view for targets, hourly output, WIP, rework, loss time, and line performance.</p>
-            <div class="feature-points">
-              <span><i></i> Faster line-status review</span>
-              <span><i></i> Consistent KPI visibility</span>
-              <span><i></i> Cross-functional monitoring</span>
-            </div>
-            <div class="tag-row"><span>PHP</span><span>MySQL</span><span>JavaScript</span><span>Data Visualization</span></div>
-            <button class="text-button project-detail-button" data-project="production-dashboard" type="button">View Case Study <span>↗</span></button>
-          </div>
-        </article>
-
-        <div class="featured-new-head reveal">
-          <div class="new-project-label"><span class="new-project-dot"></span> NEWLY DOCUMENTED PROJECTS</div>
-          <p>From faster shop-floor response to structured employee workflows — real products shaped by operational needs.</p>
-        </div>
-
-        <div class="spotlight-grid">
-          <article class="spotlight-card spotlight-andon reveal">
-            <div class="spotlight-image">
-              <img alt="Andon Call smart response Android system overview" loading="lazy" src="assets/projects/new/andon-call-overview.webp" />
-              <span class="spotlight-image-badge">MOBILE APPLICATION</span>
-            </div>
-            <div class="spotlight-body">
-              <div class="project-meta"><span>02 / SMART FACTORY</span><span>2026</span></div>
-              <h3>Andon Call <span>— Smart Response System</span></h3>
-              <p>Android-based assistance requests connecting production lines with support teams for quality and process issues.</p>
-              <div class="spotlight-feature-list"><span>Priority call &amp; incoming overlay</span><span>Team-specific routing</span><span>Call status &amp; history</span></div>
-              <div class="spotlight-actions">
-                <button class="text-button project-detail-button" data-project="andon-call" type="button">Explore Project <span>↗</span></button>
-                <button class="spotlight-secondary gallery-open" data-image="assets/projects/new/andon-receiver-console.webp" data-tag="ANDROID APP" data-title="Andon Call — Receiver Console" data-desc="Receiver-side interface for process engineering, with active-call and overlay support." type="button">App Screens <span>↗</span></button>
-              </div>
-            </div>
-          </article>
-          <article class="spotlight-card spotlight-portal reveal delay-1">
-            <div class="spotlight-image">
-              <img alt="Portal Karyawan supervisor dashboard with internal figures and identity redacted" loading="lazy" src="assets/projects/new/portal-dashboard-anonymized.webp" />
-              <span class="spotlight-image-badge">WORKFORCE OPERATIONS</span>
-            </div>
-            <div class="spotlight-body">
-              <div class="project-meta"><span>03 / INTERNAL PORTAL</span><span>2026</span></div>
-              <h3>Portal Karyawan <span>— Workforce Management</span></h3>
-              <p>Role-based employee portal connecting attendance, overtime, warning letters, skill matrix, and supervisor approvals.</p>
-              <div class="spotlight-feature-list"><span>Attendance &amp; overtime</span><span>SP letters &amp; verification</span><span>Skill matrix &amp; user roles</span></div>
-              <div class="spotlight-actions">
-                <button class="text-button project-detail-button" data-project="employee-portal" type="button">Explore Project <span>↗</span></button>
-                <button class="spotlight-secondary gallery-open" data-image="assets/projects/new/portal-overtime-anonymized.webp" data-tag="DATA ANONYMIZED" data-title="Portal Karyawan — Overtime Workflow" data-desc="Leader-side overtime requests and approval status. Original employee identities, dates, hours and counts are permanently hidden in this public screenshot." type="button">Overtime View <span>↗</span></button>
-              </div>
-              <p class="privacy-caption">Screenshots anonymized for public viewing — internal figures and personal data hidden.</p>
-            </div>
-          </article>
-        </div>
-
-        <div class="spotlight-screen-strip reveal" aria-label="Additional application screens">
-          <div class="screen-strip-head"><strong>More interface previews</strong><span>Click to inspect</span></div>
-          <div class="screen-strip-items">
-            <button class="screen-shot gallery-open" type="button" data-image="assets/projects/new/andon-receiver-console.webp" data-tag="ANDROID" data-title="Andon Call — Receiver Console" data-desc="Process Engineering receiver interface with incoming calls, history, and priority overlay controls.">
-              <img alt="Andon Call PE receiver console" src="assets/projects/new/andon-receiver-console.webp" loading="lazy" /><span>Receiver console ↗</span>
-            </button>
-            <button class="screen-shot gallery-open" type="button" data-image="assets/projects/new/andon-priority-call.webp" data-tag="ANDROID" data-title="Andon Call — Priority Overlay" data-desc="Priority call interface designed to alert a receiving team when the application is in the background.">
-              <img alt="Andon Call high priority overlay on Android" src="assets/projects/new/andon-priority-call.webp" loading="lazy" /><span>Priority overlay ↗</span>
-            </button>
-            <button class="screen-shot gallery-open" type="button" data-image="assets/projects/new/portal-login-anonymized.webp" data-tag="ANONYMIZED" data-title="Portal Karyawan — Login" data-desc="Role-based employee access screen with credentials removed from the public preview.">
-              <img alt="Portal Karyawan login screen with credentials hidden" src="assets/projects/new/portal-login-anonymized.webp" loading="lazy" /><span>Secure login ↗</span>
-            </button>
-            <button class="screen-shot gallery-open" type="button" data-image="assets/projects/new/portal-overtime-anonymized.webp" data-tag="ANONYMIZED" data-title="Portal Karyawan — Overtime Workflow" data-desc="Leader overtime requests and approval tracking. Employee records, dates, counts, and line identifiers are intentionally hidden.">
-              <img alt="Portal Karyawan overtime table with all sensitive record values removed" src="assets/projects/new/portal-overtime-anonymized.webp" loading="lazy" /><span>Overtime approval ↗</span>
-            </button>
-          </div>
-        </div>
-
-        <div class="project-grid project-grid-three">
-          <article class="project-card reveal">
-            <div class="project-image">
-              <img alt="Digital Work Instruction System" loading="lazy" src="assets/projects/work-instruction-system.png" />
-              <span class="project-chip">Standardization</span>
-            </div>
-            <div class="project-card-content">
-              <div class="project-meta"><span>02</span><span>Digital Document</span></div>
-              <h3>Digital Work Instruction</h3>
-              <p>Structured work steps, visuals, standards, tools, cycle time, and revision control.</p>
-              <button class="text-button project-detail-button" data-project="work-instruction" type="button">Project Details <span>↗</span></button>
-            </div>
-          </article>
-
-          <article class="project-card reveal delay-1">
-            <div class="project-image">
-              <img alt="Cleaning Stock Management System" loading="lazy" src="assets/projects/cleaning-stock-dashboard.webp" />
-              <span class="project-chip">Inventory Control</span>
-            </div>
-            <div class="project-card-content">
-              <div class="project-meta"><span>03</span><span>Inventory System</span></div>
-              <h3>Cleaning Stock Management</h3>
-              <p>Stock, requests, incoming and outgoing goods, alerts, reporting, and access control.</p>
-              <button class="text-button project-detail-button" data-project="cleaning-stock" type="button">Project Details <span>↗</span></button>
-            </div>
-          </article>
-
-          <article class="project-card reveal">
-            <div class="project-image">
-              <img alt="Clone Scanner SSD and NVMe Detector" loading="lazy" src="assets/projects/gallery/clone-scanner-dashboard.jpg" />
-              <span class="project-chip">Production Automation</span>
-            </div>
-            <div class="project-card-content">
-              <div class="project-meta"><span>04</span><span>Desktop Utility</span></div>
-              <h3>Clone Scanner</h3>
-              <p>Automatic validation for storage, serial number, firmware, health, capacity, and Windows build.</p>
-              <button class="text-button project-detail-button" data-project="clone-scanner" type="button">Project Details <span>↗</span></button>
-            </div>
-          </article>
-        </div>
-
-        <details class="system-archive reveal">
-          <summary>
-            <span><small>MORE WORK</small><strong>Explore additional manufacturing systems</strong></span>
-            <span class="archive-count">7 PROJECT VIEWS <i>＋</i></span>
-          </summary>
-          <div class="gallery-grid compact-gallery">
-            <article class="gallery-card">
-              <div class="gallery-thumb"><img alt="Production KPI Dashboard" loading="lazy" src="assets/projects/production-kpi-dashboard.webp" /><span class="gallery-tag">Performance</span></div>
-              <div class="gallery-copy"><h3>Production KPI Dashboard</h3><button class="text-button gallery-open" data-desc="A management view for operational health, trends, achievement, focus areas, and key issues." data-image="assets/projects/production-kpi-dashboard.webp" data-tag="Performance" data-title="Production KPI Dashboard" type="button">View Screen <span>↗</span></button></div>
-            </article>
-            <article class="gallery-card">
-              <div class="gallery-thumb"><img alt="Maintenance Summary Dashboard" loading="lazy" src="assets/projects/maintenance-dashboard.png" /><span class="gallery-tag">Maintenance</span></div>
-              <div class="gallery-copy"><h3>Maintenance Summary</h3><button class="text-button gallery-open" data-desc="Tracks maintenance projects, equipment condition, inspections, evidence, and follow-up actions." data-image="assets/projects/maintenance-dashboard.png" data-tag="Maintenance" data-title="Maintenance Summary Dashboard" type="button">View Screen <span>↗</span></button></div>
-            </article>
-            <article class="gallery-card">
-              <div class="gallery-thumb"><img alt="Manpower Cost Dashboard" loading="lazy" src="assets/projects/mp-cost-dashboard.webp" /><span class="gallery-tag">Cost Analytics</span></div>
-              <div class="gallery-copy"><h3>Manpower Cost Dashboard</h3><button class="text-button gallery-open" data-desc="Connects production output, manpower cost, and cost per unit for efficiency analysis." data-image="assets/projects/mp-cost-dashboard.webp" data-tag="Cost Analytics" data-title="Manpower Cost Dashboard" type="button">View Screen <span>↗</span></button></div>
-            </article>
-            <article class="gallery-card">
-              <div class="gallery-thumb"><img alt="PPIC Dashboard Intransit Material" loading="lazy" src="assets/projects/gallery/ppic-intransit-dashboard.png" /><span class="gallery-tag">PPIC</span></div>
-              <div class="gallery-copy"><h3>PPIC In-transit Material</h3><button class="text-button gallery-open" data-desc="Tracks material status, verification, warehouse distribution, line distribution, and priority items." data-image="assets/projects/gallery/ppic-intransit-dashboard.png" data-tag="PPIC" data-title="PPIC In-transit Material Dashboard" type="button">View Screen <span>↗</span></button></div>
-            </article>
-            <article class="gallery-card">
-              <div class="gallery-thumb"><img alt="Repair Combined Public Dashboard" loading="lazy" src="assets/projects/gallery/repair-public-dashboard.png" /><span class="gallery-tag">Repair Flow</span></div>
-              <div class="gallery-copy"><h3>Repair Flow Dashboard</h3><button class="text-button gallery-open" data-desc="Summarizes opening balance, quantity in, quantity out, remaining balance, and repair-area flow." data-image="assets/projects/gallery/repair-public-dashboard.png" data-tag="Repair Flow" data-title="Repair Combined Public Dashboard" type="button">View Screen <span>↗</span></button></div>
-            </article>
-            <article class="gallery-card">
-              <div class="gallery-thumb"><img alt="IPQC Findings Dashboard" loading="lazy" src="assets/projects/gallery/ipqc-findings-dashboard.png" /><span class="gallery-tag">IPQC</span></div>
-              <div class="gallery-copy"><h3>IPQC Findings Dashboard</h3><button class="text-button gallery-open" data-desc="Shows findings, involved operators, production lines, categories, and user rankings." data-image="assets/projects/gallery/ipqc-findings-dashboard.png" data-tag="IPQC" data-title="IPQC Findings Dashboard" type="button">View Screen <span>↗</span></button></div>
-            </article>
-            <article class="gallery-card">
-              <div class="gallery-thumb"><img alt="OQC Dashboard" loading="lazy" src="assets/projects/gallery/oqc-dashboard.png" /><span class="gallery-tag">OQC</span></div>
-              <div class="gallery-copy"><h3>OQC Quality Dashboard</h3><button class="text-button gallery-open" data-desc="Reviews defect totals, failure rates, line distribution, causes, trends, and responsible users." data-image="assets/projects/gallery/oqc-dashboard.png" data-tag="OQC" data-title="OQC Quality Dashboard" type="button">View Screen <span>↗</span></button></div>
-            </article>
-          </div>
-        </details>
-      </div>
-    </section>
-
     <section class="section section-contrast" id="journey">
       <div class="container">
         <div class="section-head reveal">
           <div>
             <p class="section-kicker">05 / CAREER JOURNEY</p>
-            <h2>Experience built from the production floor upward.</h2>
+            <h2>A career connecting engineering and technology.</h2>
           </div>
-          <p class="section-intro">Each role added a stronger understanding of product quality, technical problems, and manufacturing processes.</p>
+          <p class="section-intro">My professional experience in operations and engineering complements my studies and work in software development.</p>
         </div>
 
         <div class="career-layout">
           <aside class="career-summary reveal">
             <p class="card-label">PROGRESSION</p>
             <h3>Operator → Technician → Process Engineer</h3>
-            <p>Hands-on operational experience now applied to process improvement and manufacturing digitalization.</p>
+            <p>Hands-on operational experience informs my approach to system design, automation and problem-solving.</p>
             <div class="career-line"><span></span><span></span><span></span><span></span></div>
           </aside>
 
@@ -521,28 +515,16 @@
         <div class="section-head reveal">
           <div>
             <p class="section-kicker">06 / TOOLS &amp; EXPERTISE</p>
-            <h2>Manufacturing knowledge supported by data and software.</h2>
+            <h2>Technical skills across software, IT and engineering.</h2>
           </div>
-          <p class="section-intro">Technology is a supporting tool—the objective is always a clearer, faster, and more controlled process.</p>
+          <p class="section-intro">A cross-disciplinary toolkit for application development, data-driven systems, automation and process improvement.</p>
         </div>
 
         <div class="skills-layout">
-          <article class="skill-panel reveal">
-            <div class="skill-panel-head"><span>01</span><h3>Process Engineering</h3></div>
-            <div class="skill-tags"><span>Process Improvement</span><span>Cycle Time</span><span>Line Balancing</span><span>RCA</span><span>Work Instruction</span></div>
-          </article>
-          <article class="skill-panel reveal delay-1">
-            <div class="skill-panel-head"><span>02</span><h3>Data &amp; Performance</h3></div>
-            <div class="skill-tags"><span>Production KPI</span><span>Excel</span><span>SQL</span><span>Data Analysis</span><span>Dashboard Design</span></div>
-          </article>
-          <article class="skill-panel reveal">
-            <div class="skill-panel-head"><span>03</span><h3>Software Development</h3></div>
-            <div class="skill-tags"><span>PHP</span><span>MySQL</span><span>JavaScript</span><span>Python</span><span>Java</span></div>
-          </article>
-          <article class="skill-panel reveal delay-1">
-            <div class="skill-panel-head"><span>04</span><h3>Manufacturing Digitalization</h3></div>
-            <div class="skill-tags"><span>Internal Web Systems</span><span>Traceability</span><span>Automation</span><span>Quality Systems</span><span>Digital Workflow</span></div>
-          </article>
+          <article class="skill-panel reveal"><div class="skill-panel-head"><span>01</span><h3>Software Development</h3></div><div class="skill-tags"><span>PHP</span><span>JavaScript</span><span>Python</span><span>Java</span><span>HTML &amp; CSS</span><span>Web Applications</span><span>Android Applications</span></div></article>
+          <article class="skill-panel reveal"><div class="skill-panel-head"><span>02</span><h3>IT &amp; Business Systems</h3></div><div class="skill-tags"><span>MySQL</span><span>SQL</span><span>Role-based Access</span><span>Technical Troubleshooting</span><span>Internal Systems</span><span>Digital Workflow</span></div></article>
+          <article class="skill-panel reveal"><div class="skill-panel-head"><span>03</span><h3>Data &amp; Automation</h3></div><div class="skill-tags"><span>Excel</span><span>Data Analysis</span><span>Dashboard Design</span><span>KPI Monitoring</span><span>Desktop Utilities</span><span>Task Automation</span></div></article>
+          <article class="skill-panel reveal"><div class="skill-panel-head"><span>04</span><h3>Process Engineering</h3></div><div class="skill-tags"><span>Process Improvement</span><span>Cycle Time</span><span>Line Balancing</span><span>RCA</span><span>Work Instruction</span><span>Quality Systems</span></div></article>
         </div>
       </div>
     </section>
@@ -552,8 +534,8 @@
         <div class="contact-card reveal">
           <div class="contact-copy">
             <p class="section-kicker">07 / LET'S CONNECT</p>
-            <h2>Let’s improve manufacturing through better processes and systems.</h2>
-            <p>Open to professional collaboration and opportunities in Process Engineering, manufacturing analytics, and digitalization.</p>
+            <h2>Let’s build better software, systems and processes.</h2>
+            <p>Open to opportunities in IT, Software Development, Business Systems, Automation, Data Analytics and Process Engineering.</p>
           </div>
           <div class="contact-actions">
             <a class="button button-primary" href="mailto:abdulkholikk953@gmail.com">Send Email <span>↗</span></a>
@@ -570,8 +552,8 @@
 
   <footer class="site-footer">
     <div class="container footer-wrap">
-      <div><strong>Abdul Kholik</strong><span>Staff Process Engineer</span></div>
-      <p>© <span id="year"></span> Process · Data · Digitalization</p>
+      <div><strong>Abdul Kholik</strong><span>IT · Software Development · Process Engineering</span></div>
+      <p>© <span id="year"></span> Software · IT · Data · Engineering</p>
       <a href="#home">Back to Top ↑</a>
     </div>
   </footer>
@@ -601,7 +583,7 @@
       <button aria-label="Close gallery" class="modal-close" data-close-gallery type="button">×</button>
       <div class="gallery-shell-media"><img alt="" id="galleryImage" src="" /></div>
       <div class="gallery-shell-content">
-        <div class="project-meta"><span id="galleryTag"></span><span id="galleryContext">Manufacturing System</span></div>
+        <div class="project-meta"><span id="galleryTag"></span><span id="galleryContext">Digital System</span></div>
         <h2 id="galleryTitle"></h2>
         <p class="modal-summary" id="galleryDescription"></p>
         <div class="fieldwork-lightbox-controls" id="fieldworkLightboxControls" hidden>
@@ -615,6 +597,17 @@
     </div>
   </div>
 
-  <script src="script.js"></script>
+  <div class="ak-search-overlay" id="akSearchOverlay" hidden>
+    <div class="ak-search-backdrop" data-search-close></div>
+    <section class="ak-search-dialog" role="dialog" aria-modal="true" aria-labelledby="akSearchTitle">
+      <div class="ak-search-head"><span id="akSearchTitle">Search workspace</span><kbd>ESC</kbd></div>
+      <label class="ak-search-input-wrap"><span aria-hidden="true">⌕</span><input id="akSearchInput" type="search" placeholder="Search projects, skills, experience…" autocomplete="off" /></label>
+      <div class="ak-search-results" id="akSearchResults" role="listbox" aria-label="Search results"></div>
+      <div class="ak-search-foot"><span>↑ ↓ to navigate</span><span>Enter to open</span><span>Ctrl + K to search</span></div>
+    </section>
+  </div>
+
+  <script src="script.js?v=3"></script>
+  <script defer src="desktop.js?v=8"></script>
 </body>
 </html>
